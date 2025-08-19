@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="두 개의 값을 입력하면 나머지 두 값이 자동으로 계산되는 다용도 퍼센트 계산기입니다.">
+    <title>퍼센트 계산기</title>
+    <link rel="stylesheet" href="index.css">
+    <script type="module" src="index.tsx"></script>
+</head>
+<body>
+    <div id="app">
+        <h1>퍼센트 계산기</h1>
+        <div class="calculator">
+            <div class="input-group">
+                <label for="initialValue">최초값</label>
+                <input type="text" inputmode="decimal" id="initialValue" placeholder="값을 입력하세요">
+            </div>
+            <div class="input-group">
+                <label for="changeValue">증/가감값</label>
+                <input type="text" inputmode="decimal" id="changeValue" placeholder="값을 입력하세요">
+            </div>
+            <div class="input-group">
+                <label for="percentageChange">증/가감율 (%)</label>
+                <input type="text" inputmode="decimal" id="percentageChange" placeholder="값을 입력하세요">
+            </div>
+            <div class="input-group">
+                <label for="finalValue">최종값</label>
+                <input type="text" inputmode="decimal" id="finalValue" placeholder="값을 입력하세요">
+            </div>
+            <button id="resetButton">초기화</button>
+        </div>
+    </div>
+</body>
+</html>

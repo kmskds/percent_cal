@@ -1,0 +1,5 @@
+{
+  "name": "Percentage Calculator",
+  "description": "A calculator that automatically finds the other two values when two of the following are provided: initial value, change value, percentage change, and final value.",
+  "requestFramePermissions": []
+}
